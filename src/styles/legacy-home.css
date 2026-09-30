@@ -96,8 +96,8 @@
   .step{position:relative;}
   .step .num{font-family:var(--script);font-size:clamp(88px,9vw,132px);color:var(--turquoise-deep);line-height:.75;display:block;}
   .step .num em{font-family:var(--sans);font-style:normal;font-size:14px;font-weight:700;letter-spacing:.2em;color:var(--taupe);vertical-align:top;margin-left:16px;position:relative;top:14px;}
-  .step h4{font-family:var(--hand);font-weight:600;font-size:34px;color:var(--ink);margin:6px 0 12px;line-height:1.05;}
-  .step p{font-family:var(--hand);font-size:22px;line-height:1.45;color:var(--ink-soft);max-width:24ch;margin:0;}
+  .step h4{font-family:var(--serif);font-weight:400;font-size:28px;color:var(--ink);margin:6px 0 12px;line-height:1.15;}
+  .step p{font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink-soft);max-width:24ch;margin:0;}
   .step:nth-child(2){transform:translateY(28px);}
   .step:nth-child(3){transform:translateY(8px);}
   .step .dash{position:absolute;top:44px;right:-13%;width:26%;height:2px;background:linear-gradient(90deg,var(--turquoise-deep),transparent);opacity:.5;}

@@ -5,6 +5,7 @@
       "name": "soul-explorer-site",
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
+      "cwd": "/Users/alessandrafadda/Documents/soul-explorer-site",
       "port": 3000
     }
   ]

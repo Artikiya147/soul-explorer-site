@@ -104,6 +104,10 @@ export function Nav({ light }: { light?: boolean }) {
                 <span>Oracle Reading</span>
                 <em className="free">Free · cards + a message</em>
               </a>
+              <a href="/manifest">
+                <span>Manifestation Protocol</span>
+                <em>Master guidebook + daily practice</em>
+              </a>
               <a href="/meditations">
                 <span>Meditations</span>
                 <em>The guided series</em>
@@ -184,6 +188,7 @@ export function Nav({ light }: { light?: boolean }) {
         <a href="/oracle">
           Oracle <em>reading</em>
         </a>
+        <a href="/manifest">Manifestation Protocol</a>
         <a href="/meditations">Meditations</a>
         <a href="/community">Community</a>
         <a href="/blog">Journal</a>

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import {
   Italiana,
   Tenor_Sans,
-  Sacramento,
   Petit_Formal_Script,
+  Mrs_Saint_Delafield,
 } from "next/font/google";
 import "../styles/legacy-styles.css";
 import "../styles/legacy-pages.css";
@@ -29,16 +29,16 @@ const tenor = Tenor_Sans({
   variable: "--font-tenor",
 });
 
-const sacramento = Sacramento({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-sacramento",
-});
-
 const petitFormalScript = Petit_Formal_Script({
   subsets: ["latin"],
   weight: "400",
   variable: "--font-petit-formal-script",
+});
+
+const mrsSaintDelafield = Mrs_Saint_Delafield({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-mrs-saint-delafield",
 });
 
 export const metadata: Metadata = {
@@ -51,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={`${italiana.variable} ${tenor.variable} ${sacramento.variable} ${petitFormalScript.variable}`}
+      className={`${italiana.variable} ${tenor.variable} ${petitFormalScript.variable} ${mrsSaintDelafield.variable}`}
       suppressHydrationWarning
     >
       <body className="paper grain">

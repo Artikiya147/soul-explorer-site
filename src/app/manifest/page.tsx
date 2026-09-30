@@ -8,15 +8,19 @@ import "./manifest.css";
 export const metadata: Metadata = {
   title: "The 12-Month Soul Manifestation Protocol · Soul Explorer",
   description:
-    "A master guidebook to manifest from the soul, month by month. 12 months of soul-aligned intention, ritual and quantum activation.",
+    "A master guidebook and guided online practice to manifest from the soul, month by month. 12 months of soul-aligned intention, ritual and quantum activation.",
   openGraph: {
     title: "The 12-Month Soul Manifestation Protocol",
-    description: "Manifest from the soul, month by month.",
+    description: "The master guidebook, plus the guided online practice.",
     images: ["/assets/manifest-cover.png"],
   },
 };
 
 const INSIDE = [
+  {
+    h: "The online practice, included",
+    p: "Sign in on any device and move through the guided 6-step session with a timer, then watch your journey fill in on a real calendar — not just a PDF to read once.",
+  },
   {
     h: "12 monthly soul protocols",
     p: "One for each month, aligned to the energy of the season and the lunar cycle.",
@@ -101,13 +105,13 @@ export default function ManifestPage() {
                 <span className="sep">·</span>
                 <span>Manifestation Protocol</span>
               </nav>
-              <p className="label pd-eyebrow">Master Guidebook · Digital PDF</p>
+              <p className="label pd-eyebrow">Master Guidebook + Online Practice</p>
               <h1 className="pd-title">
                 The 12-Month Soul <em>Manifestation Protocol</em>
               </h1>
               <p className="pd-dek">
                 A master guidebook to manifest from the soul, not the mind, month by month,
-                cycle by cycle.
+                cycle by cycle — plus the guided online practice to actually live it, daily.
               </p>
 
               <div className="pd-price-row">
@@ -115,7 +119,7 @@ export default function ManifestPage() {
                 <AddToCartButton item={manifestItem} label="Add to cart" />
               </div>
               <p className="pd-note">
-                Instant digital download · PDF · Works on any device
+                Instant PDF download, plus sign-in access to the online practice · Works on any device
               </p>
 
               <div className="pd-inside">
@@ -163,10 +167,19 @@ export default function ManifestPage() {
                   </svg>
                   Keep it forever, use it every year
                 </div>
+                <div>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--lavender-deep)" strokeWidth="1.6">
+                    <path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8" strokeLinecap="round" />
+                  </svg>
+                  Plus the guided online practice, on any device
+                </div>
               </div>
 
               <div className="pd-cta">
                 <AddToCartButton item={manifestItem} label="Get the guidebook · €17" />
+                <a className="btn btn-line" href="/manifest/practice">
+                  Already own it? Open your practice
+                </a>
                 <a className="pd-back" href="/shop">
                   ← Back to shop
                 </a>

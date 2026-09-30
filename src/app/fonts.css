@@ -4,8 +4,8 @@
 :root {
   --serif: var(--font-italiana), Georgia, serif;
   --sans: var(--font-tenor), system-ui, sans-serif;
-  --script: var(--font-sacramento), cursive;
+  --script: var(--font-mrs-saint-delafield), cursive;
   --script-caption: var(--font-petit-formal-script), cursive;
-  --formal: var(--font-sacramento), cursive;
-  --hand: var(--font-sacramento), cursive;
+  --formal: var(--font-mrs-saint-delafield), cursive;
+  --hand: var(--font-mrs-saint-delafield), cursive;
 }
