@@ -109,7 +109,7 @@ export function SessionPractice({
             <input
               id="focusIn"
               className="mp-cin"
-              placeholder="e.g. My life in Hua Hin, 12 months from now"
+              placeholder="e.g. My life 12 months from now"
               value={focus}
               onChange={(e) => setFocus(e.target.value)}
             />

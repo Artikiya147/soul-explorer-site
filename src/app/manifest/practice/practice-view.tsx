@@ -214,19 +214,19 @@ function BlueprintTab({
         <div className="grid2">
           <div className="field">
             <label>Where you live</label>
-            <input className="inp" placeholder="A bright home by the sea…" value={local.where ?? ""} onChange={(e) => set("where", e.target.value)} />
+            <input className="inp" placeholder="Describe where you're living" value={local.where ?? ""} onChange={(e) => set("where", e.target.value)} />
           </div>
           <div className="field">
             <label>Who you&apos;re with</label>
-            <input className="inp" placeholder="People who feel like home…" value={local.who ?? ""} onChange={(e) => set("who", e.target.value)} />
+            <input className="inp" placeholder="Describe who you're with" value={local.who ?? ""} onChange={(e) => set("who", e.target.value)} />
           </div>
           <div className="field">
             <label>What you&apos;re doing</label>
-            <input className="inp" placeholder="Work that feels like my soul's purpose…" value={local.doing ?? ""} onChange={(e) => set("doing", e.target.value)} />
+            <input className="inp" placeholder="Describe what you're doing" value={local.doing ?? ""} onChange={(e) => set("doing", e.target.value)} />
           </div>
           <div className="field">
             <label>How you feel</label>
-            <input className="inp" placeholder="Free, safe, deeply at peace…" value={local.feel ?? ""} onChange={(e) => set("feel", e.target.value)} />
+            <input className="inp" placeholder="Describe how you feel" value={local.feel ?? ""} onChange={(e) => set("feel", e.target.value)} />
           </div>
         </div>
 
@@ -238,7 +238,7 @@ function BlueprintTab({
           <div className="mile" key={m.id}>
             <input
               className="inp"
-              placeholder="A milestone…"
+              placeholder="Describe one specific milestone"
               value={m.text}
               onChange={(e) => {
                 const next = { ...local };
@@ -278,26 +278,26 @@ function BlueprintTab({
         <div className="grid2">
           <div className="field">
             <label>Location</label>
-            <input className="inp" placeholder="Hua Hin, Thailand" value={local.inkLocation ?? ""} onChange={(e) => set("inkLocation", e.target.value)} />
+            <input className="inp" placeholder="Where are you living?" value={local.inkLocation ?? ""} onChange={(e) => set("inkLocation", e.target.value)} />
           </div>
           <div className="field">
             <label>Amount</label>
-            <input className="inp" placeholder="€6,000 a month" value={local.inkAmount ?? ""} onChange={(e) => set("inkAmount", e.target.value)} />
+            <input className="inp" placeholder="What amount or income?" value={local.inkAmount ?? ""} onChange={(e) => set("inkAmount", e.target.value)} />
           </div>
           <div className="field">
             <label>Emotion</label>
-            <input className="inp" placeholder="calm, abundant and free" value={local.inkEmotion ?? ""} onChange={(e) => set("inkEmotion", e.target.value)} />
+            <input className="inp" placeholder="How do you feel?" value={local.inkEmotion ?? ""} onChange={(e) => set("inkEmotion", e.target.value)} />
           </div>
           <div className="field">
             <label>People / environment</label>
-            <input className="inp" placeholder="loving people and the sound of the ocean" value={local.inkPeople ?? ""} onChange={(e) => set("inkPeople", e.target.value)} />
+            <input className="inp" placeholder="Who's with you, and what's around you?" value={local.inkPeople ?? ""} onChange={(e) => set("inkPeople", e.target.value)} />
           </div>
         </div>
         <div className="field">
           <label>Sensory details</label>
           <textarea
             className="inp"
-            placeholder="I wake to warm light through white curtains…"
+            placeholder="Describe what you see, hear, and feel"
             value={local.inkDetails ?? ""}
             onChange={(e) => set("inkDetails", e.target.value)}
           />
